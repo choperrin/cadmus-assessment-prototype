@@ -24,7 +24,7 @@ export function CadmusMarker({row,rows,select,back,draft,change,done,references}
   change({scores,grade:String(Object.values(scores).reduce((sum,n)=>sum+n,0))})
  }
  return <section className="classic-marker"><header className="marker-top">
- <button className="edu-back" onClick={back} aria-label="Back to submissions"><ChevronLeft size={17}/><img src="/cadmus-feather.png" alt=""/></button>
+ <button className="edu-back" onClick={back} aria-label="Back to submissions"><ChevronLeft size={17}/><img src={import.meta.env.BASE_URL + 'cadmus-feather.png'} alt=""/></button>
  <h1>Melbourne architecture essay</h1>
  <select aria-label="Select student" value={row.id} onChange={e=>navigate(Number(e.target.value))}>{rows.map(r=><option key={r.id} value={r.id}>{r.group} – {r.name}</option>)}</select>
  <button aria-label="Previous student" disabled={index<1} onClick={()=>navigate(rows[index-1].id)}><ChevronLeft size={16}/></button><small>{index+1}/{rows.length}</small>

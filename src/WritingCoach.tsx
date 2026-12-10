@@ -4,7 +4,7 @@ import { criteria, type ChatTurn } from './model'
 
 import { ProcessMetrics } from './ProcessMetrics'
 
-export function EveAvatar(){return <img className="eve-avatar" src="/eve-pink-scribe.png" alt="" width="32" height="32"/>}
+export function EveAvatar(){return <img className="eve-avatar" src={import.meta.env.BASE_URL + 'eve-pink-scribe.png'} alt="" width="32" height="32"/>}
 
 function EveMessage({children}:{children:import('react').ReactNode}){
  return <article className="eve-message" aria-label="Message from Europa"><div className="coach-turn">{children}</div></article>
